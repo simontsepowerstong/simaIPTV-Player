@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#1a1a2e"
+        android:pathData="M0,0h320v180H0z" />
+
+    <!-- TV icon -->
+    <path
+        android:fillColor="#e94560"
+        android:pathData="M100,50 L220,50 Q230,50 230,60 L230,120 Q230,130 220,130 L100,130 Q90,130 90,120 L90,60 Q90,50 100,50 Z" />
+    <path
+        android:strokeColor="#ffffff"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M105,58 L215,58 Q222,58 222,65 L222,118 Q222,125 215,125 L105,125 Q98,125 98,118 L98,65 Q98,58 105,58 Z" />
+    <path
+        android:fillColor="#e94560"
+        android:pathData="M130,132 L190,132 L160,145 Z" />
+
+    <!-- Text: IPTV -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M80,160 L90,160 L90,145 L95,145 L95,160 L105,160 L105,145 L110,145 L110,160 L120,160 L120,142 Q120,140 118,140 L82,140 Q80,140 80,142 Z" />
+
+    <!-- Antenna lines -->
+    <path
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M160,50 L145,30" />
+    <path
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M160,50 L175,30" />
+    <path
+        android:strokeColor="#e94560"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M140,25 L160,45 L180,25" />
+</vector>
